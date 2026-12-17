@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T06:29:04Z",
+  "generated_at": "2026-12-17T13:42:59Z",
   "source_repo": "y1-community/g5-stock-rom",
   "source_fallback_repo": "ryan-specter/g5-stock-rom",
   "mirror_repo": "y1-community/g5-stock-rom-mirror",
@@ -84,7 +84,7 @@
           "model": "G5",
           "type": "Stock",
           "size": 2123522079,
-          "sha256": "b11b8fa66263f00c5edb493218fda0c0bb0c6bcf15f53f20bcf427640f883919",
+          "sha256": "478dd90ed098568e81a7228a1e3e04e14b2c0821bf520f914a655d5f30f34920",
           "url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-windows-legacy.zip"
         },
@@ -95,7 +95,7 @@
           "model": "G5",
           "type": "Stock",
           "size": 2121936364,
-          "sha256": "6da030173d35d7f240006c9aa2e6440f6a181a6bed15dc07e8a62d23861bbf00",
+          "sha256": "aa08b2fd57d0fc9956eede7c086e49a21f2face30f30da0c49fb2f68d3e335c5",
           "url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-linux-legacy.zip"
         }
